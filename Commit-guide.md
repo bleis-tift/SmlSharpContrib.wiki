@@ -12,3 +12,4 @@
  * :green_heart: when fixing the CI build
  * :white_check_mark: when adding tests
  * :lock: when dealing with security
+ * :package: update build environment
